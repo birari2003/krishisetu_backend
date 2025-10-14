@@ -1,0 +1,39 @@
+2025/10/14-09:30:30.712 c519 Reusing MANIFEST /home/gauarav/AndroidStudioProjects/farmer/krishisetu_backend/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/14-09:30:30.712 c519 Recovering log #2027
+2025/10/14-09:30:30.747 c519 Reusing old log /home/gauarav/AndroidStudioProjects/farmer/krishisetu_backend/.wwebjs_auth/session/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/002027.log 
+2025/10/14-09:30:32.610 c55c Level-0 table #2043: started
+2025/10/14-09:30:32.618 c55c Level-0 table #2043: 555928 bytes OK
+2025/10/14-09:30:32.621 c55c Delete type=0 #2027
+2025/10/14-09:30:32.621 c55c Manual compaction at level-0 from '\x00s\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00t\x00\x00\x00' @ 0 : 0; will stop at '\x00s\x00\x00\x05' @ 4846167 : 1
+2025/10/14-09:30:32.621 c55c Compacting 1@0 + 1@1 files
+2025/10/14-09:30:32.635 c55c Generated table #2044@0: 14429 keys, 267999 bytes
+2025/10/14-09:30:32.638 c55c Generated table #2045@0: 125 keys, 13832 bytes
+2025/10/14-09:30:32.638 c55c Compacted 1@0 + 1@1 files => 281831 bytes
+2025/10/14-09:30:32.641 c55c compacted to: files[ 0 2 16 0 0 0 0 ]
+2025/10/14-09:30:32.641 c55c Delete type=2 #2043
+2025/10/14-09:30:32.641 c55c Manual compaction at level-0 from '\x00s\x00\x00\x05' @ 4846167 : 1 .. '\x00t\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/14-09:30:34.434 c513 Compacting 1@1 + 10@2 files
+2025/10/14-09:30:34.516 c513 Generated table #2046@1: 89437 keys, 2241694 bytes
+2025/10/14-09:30:34.609 c513 Generated table #2047@1: 96527 keys, 2263192 bytes
+2025/10/14-09:30:34.645 c513 Generated table #2048@1: 31895 keys, 2183986 bytes
+2025/10/14-09:30:34.700 c513 Generated table #2049@1: 52042 keys, 2208138 bytes
+2025/10/14-09:30:34.775 c513 Generated table #2050@1: 62674 keys, 2231837 bytes
+2025/10/14-09:30:34.828 c513 Generated table #2051@1: 38363 keys, 2201708 bytes
+2025/10/14-09:30:34.845 c513 Generated table #2052@1: 1824 keys, 2142895 bytes
+2025/10/14-09:30:34.892 c513 Generated table #2053@1: 22682 keys, 2206343 bytes
+2025/10/14-09:30:34.942 c513 Generated table #2054@1: 38114 keys, 2193704 bytes
+2025/10/14-09:30:34.947 c513 Generated table #2055@1: 1373 keys, 193115 bytes
+2025/10/14-09:30:34.947 c513 Compacted 1@1 + 10@2 files => 20066612 bytes
+2025/10/14-09:30:34.950 c513 compacted to: files[ 0 1 16 0 0 0 0 ]
+2025/10/14-09:30:34.951 c513 Delete type=2 #2031
+2025/10/14-09:30:34.951 c513 Delete type=2 #2035
+2025/10/14-09:30:34.951 c513 Delete type=2 #2034
+2025/10/14-09:30:34.951 c513 Delete type=2 #2037
+2025/10/14-09:30:34.951 c513 Delete type=2 #2040
+2025/10/14-09:30:34.951 c513 Delete type=2 #2030
+2025/10/14-09:30:34.951 c513 Delete type=2 #2038
+2025/10/14-09:30:34.951 c513 Delete type=2 #2036
+2025/10/14-09:30:34.951 c513 Delete type=2 #2044
+2025/10/14-09:30:34.951 c513 Delete type=2 #2032
+2025/10/14-09:30:34.951 c513 Delete type=2 #2039
+2025/10/14-09:30:34.951 c513 Delete type=2 #2033
