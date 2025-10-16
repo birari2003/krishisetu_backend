@@ -1,5 +1,8 @@
 const db = require("../config/db");
 
+// Enable promise-based queries
+const dbPromise = db.promise();
+
 const FarmerInfo = {
   create: (data, callback) => {
     const sql = `
@@ -24,21 +27,31 @@ const FarmerInfo = {
     ], callback);
   },
 
-  findAll: (callback) => {
-    db.query(
-      `SELECT f.*, u.name AS user_name, u.phone, u.role
-       FROM farmer_info f
-       JOIN users u ON f.user_id = u.user_id`,
-      callback
-    );
+  findAll: async () => {
+    try {
+      const [results] = await dbPromise.query(
+        `SELECT f.*, u.name AS user_name, u.phone, u.role
+         FROM farmer_info f
+         JOIN users u ON f.user_id = u.user_id`
+      );
+      return results;
+    } catch (error) {
+      console.error('Error in findAll:', error);
+      throw error;
+    }
   },
 
-  updateStatus: (farmer_id, status, callback) => {
-    db.query(
-      "UPDATE farmer_info SET status = ? WHERE farmer_id = ?",
-      [status, farmer_id],
-      callback
-    );
+  updateStatus: async (farmer_id, status) => {
+    try {
+      const [result] = await dbPromise.query(
+        "UPDATE farmer_info SET status = ? WHERE farmer_id = ?",
+        [status, farmer_id]
+      );
+      return result;
+    } catch (error) {
+      console.error('Error updating farmer status:', error);
+      throw error;
+    }
   }
 };
 

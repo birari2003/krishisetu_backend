@@ -22,18 +22,18 @@ exports.addFarmerInfo = (req, res) => {
 };
 
 // @desc Fetch all farmer info
-exports.fetchFarmerInfo = (req, res) => {
-  FarmerInfo.findAll((err, results) => {
-    if (err) {
-      console.error("Error fetching farmer info:", err);
-      return res.status(500).json({ message: "Error fetching data" });
-    }
+exports.fetchFarmerInfo = async (req, res) => {
+  try {
+    const results = await FarmerInfo.findAll();
     res.json(results);
-  });
+  } catch (error) {
+    console.error("Error fetching farmer info:", error);
+    res.status(500).json({ message: "Error fetching data" });
+  }
 };
 
 // @desc Update farmer status
-exports.updateFarmerStatus = (req, res) => {
+exports.updateFarmerStatus = async (req, res) => {
   const { farmer_id } = req.params;
   const { status } = req.body;
 
@@ -41,15 +41,21 @@ exports.updateFarmerStatus = (req, res) => {
     return res.status(400).json({ message: "Invalid status value" });
   }
 
-  FarmerInfo.updateStatus(farmer_id, status, (err, result) => {
-    if (err) {
-      console.error("Error updating farmer status:", err);
-      return res.status(500).json({ message: "Error updating farmer status" });
-    }
-
+  try {
+    const result = await FarmerInfo.updateStatus(farmer_id, status);
     if (result.affectedRows === 0) {
       return res.status(404).json({ message: "Farmer not found" });
     }
-    res.json({ message: `Farmer status updated to ${status}` });
-  });
+    res.json({ 
+      success: true,
+      message: `Farmer status updated to ${status}`,
+      status: status
+    });
+  } catch (error) {
+    console.error("Error updating status:", error);
+    res.status(500).json({ 
+      success: false, 
+      message: "Error updating status" 
+    });
+  }
 };
