@@ -109,7 +109,7 @@ exports.sendEmailFromUsers = async (req, res) => {
           message: error.message || 'Failed to send email'
         });
       }
-    }
+    }                                                                                                                                                                                                                                                                   
 
     // Calculate success/failure counts
     const successCount = results.filter(r => r.success).length;
